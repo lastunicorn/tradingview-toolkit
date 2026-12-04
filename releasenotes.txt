@@ -1,0 +1,1 @@
+Created parser for reading trade history documents.
