@@ -9,7 +9,7 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<ProjectReference Include="..\TradingViewToolkit\TradingViewToolkit.csproj" />
+		<ProjectReference Include="..\TradingView.Toolkit\TradingView.Toolkit.csproj" />
 	</ItemGroup>
 
 </Project>
