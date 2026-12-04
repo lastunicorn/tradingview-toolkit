@@ -1,0 +1,4 @@
+<Solution>
+	<Project Path="sources/TradingView.Toolkit.Demo/TradingView.Toolkit.Demo.csproj" />
+	<Project Path="sources/TradingView.Toolkit/TradingView.Toolkit.csproj" />
+</Solution>
